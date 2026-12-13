@@ -1,0 +1,5 @@
+Project 01 - Interactive Calculator & Unit Converter
+
+I developed a menu-driven Python CLI application with addition, subtraction, multiplication, division, and input validation. It includes kilometre-to-mile, Celsius-to-Fahrenheit, and kilogram-to-pound unit conversions. I also added online currency conversion using the Frankfurter reference-rate API. The program handles invalid input and division by zero without crashing and continues until the user selects Quit.
+
+The project was tested with 22 automated unit tests and command-line smoke tests. Currency API connectivity must be checked on the device where the project is run because the build environment could not resolve the external API host.
